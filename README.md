@@ -1,4 +1,4 @@
-# Cynthia Mutua — Portfolio (moved)
+# Cynthia Mutua: Portfolio (moved)
 
 My portfolio now lives at **[cynthiamutua.com](https://cynthiamutua.com/)**.
 This repository's GitHub Pages site redirects there. The previous version of the page is in the
@@ -16,6 +16,6 @@ commit history.
 
 ## Contact
 
-- **Email** — cmutuaa@gmail.com
-- **LinkedIn** — [in/cynthia-mutua](https://www.linkedin.com/in/cynthia-mutua/)
-- **GitHub** — [@cece15](https://github.com/cece15)
+- **Email**: cmutuaa@gmail.com
+- **LinkedIn**: [in/cynthia-mutua](https://www.linkedin.com/in/cynthia-mutua/)
+- **GitHub**: [@cece15](https://github.com/cece15)
