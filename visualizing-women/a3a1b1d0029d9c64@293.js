@@ -1088,7 +1088,7 @@ function _dumbbellChart(postSecondaryByCounty,d3)
 function _dashboard(htl,$0,$1,$2,$3,$4,$5,$6){return(
 htl.html`
 <div style="display: flex; flex-direction: column; gap: 50px; padding: 20px; max-width: 1200px; margin: auto;">
-  <h1 style="text-align: center;">Player Stats Dashboard</h1>
+  <h1 style="text-align: center;">Educational Attainment Dashboard</h1>
 </div> 
 ${$0}
 ${$1}
@@ -3269,7 +3269,5 @@ export default function define(runtime, observer) {
   main.variable(observer()).define(["md"], _60);
   main.variable(observer()).define(["md"], _61);
   main.variable(observer("groupedAndDumbbellData")).define("groupedAndDumbbellData", ["data","selectedCounty"], _groupedAndDumbbellData);
-  main.variable(observer()).define(["height","margin","d","metric","width","i","y0","y1","centerX","centerY","educationLevels","selectedYear","gender","htl"], _63);
-  main.variable(observer()).define(["height","margin","d","metric","width","i","y0","y1","centerX","centerY","educationLevels","selectedYear","gender","htl"], _64);
   return main;
 }
